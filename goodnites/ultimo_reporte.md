@@ -1,15 +1,15 @@
-# Precios Goodnites L/XL - 07-12-2026 22:50
+# Precios Goodnites L/XL - 08-12-2026 19:57
 
 | Tienda | Un. | Precio | $/unidad | Stock |
 |---|---|---|---|---|
-| Jesbriel (caja) | 44 | $35.960 | **$817** | 0 |
 | Jesbriel | 11 | $9.990 | **$908** | 15 |
 | Salcobrand | 11 | $12.399 | **$1.127** | in stock |
 
-**Mejor opcion:** Jesbriel (caja) - $817/unidad
-https://www.jesbrielpanales.cl/productos/panal-goodnites-calzon-27-57kg-talla-l-xl-4-x-11-unidades-caja/
+**Mejor opcion:** Jesbriel - $908/unidad
+https://www.jesbrielpanales.cl/productos/panal-goodnites-calzon-27-57kg-talla-l-xl-11-unidades/
 
 ## Fuentes sin dato
+- Jesbriel caja 44un: precio no encontrado
 - La Panalera 11un: precio no encontrado
 - La Panalera 22un: precio no encontrado
 - La Panalera 44un: precio no encontrado
