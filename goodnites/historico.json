@@ -1,19 +1,5 @@
 [
   {
-    "fecha": "2026-10-24T12:28:21.968126-04:00",
-    "filas": [
-      {
-        "tienda": "Salcobrand",
-        "unidades": 11,
-        "precio": 12399,
-        "precio_normal": 12399,
-        "stock": "in stock",
-        "url": "https://salcobrand.cl/products/ropa-interior-desechable-goodnites-unisex-talla-l-11-unidades",
-        "unitario": 1127
-      }
-    ]
-  },
-  {
     "fecha": "2026-10-25T12:59:34.316917-04:00",
     "filas": [
       {
@@ -1498,6 +1484,29 @@
   },
   {
     "fecha": "2026-12-16T02:23:52.789724-04:00",
+    "filas": [
+      {
+        "tienda": "Jesbriel",
+        "unidades": 11,
+        "precio": 9990,
+        "precio_normal": null,
+        "stock": "15",
+        "url": "https://www.jesbrielpanales.cl/productos/panal-goodnites-calzon-27-57kg-talla-l-xl-11-unidades/",
+        "unitario": 908
+      },
+      {
+        "tienda": "Salcobrand",
+        "unidades": 11,
+        "precio": 12399,
+        "precio_normal": 12399,
+        "stock": "in stock",
+        "url": "https://salcobrand.cl/products/ropa-interior-desechable-goodnites-unisex-talla-l-11-unidades",
+        "unitario": 1127
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-16T17:34:56.540609-04:00",
     "filas": [
       {
         "tienda": "Jesbriel",
