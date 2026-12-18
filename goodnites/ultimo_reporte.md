@@ -1,4 +1,4 @@
-# Precios Goodnites L/XL - 17-12-2026 14:15
+# Precios Goodnites L/XL - 18-12-2026 14:00
 
 | Tienda | Un. | Precio | $/unidad | Stock |
 |---|---|---|---|---|
